@@ -41,8 +41,6 @@ export const client = createClient({
   url: HASURA_ENDPOINT,
   exchanges: [cache, fetchExchange],
   fetchOptions: {
-    headers: {
-      'x-hasura-admin-secret': 'whsa433cvceR1C5Wn3Tm4rMK91FqsvgTDWH7zqzqcKaJK1TUC1d1qNPUN8fv4Vhp'
-    }
+    headers: {}
   }
 });
